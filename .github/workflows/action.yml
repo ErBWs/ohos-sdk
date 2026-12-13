@@ -100,7 +100,7 @@ jobs:
           unzip -q ohos-sdk-linux-amd64.zip
           tar -czf ohos-sdk-linux-amd64.tar.gz command-line-tools/
           sha256sum ohos-sdk-linux-amd64.tar.gz > dist/ohos-sdk-linux-amd64.tar.gz.sha256
-          split -b 1500m ohos-sdk-linux-amd64.tar.gz dist/ohos-sdk-linux-amd64.tar.gz.
+          split -b 2000m ohos-sdk-linux-amd64.tar.gz dist/ohos-sdk-linux-amd64.tar.gz.
           rm -rf command-line-tools/ ohos-sdk-linux-amd64.zip
         shell: bash
 
@@ -113,9 +113,9 @@ jobs:
 
       - name: Process and Split Windows/macOS
         run: |
-          split -b 1500m ohos-sdk-windows-amd64.zip dist/ohos-sdk-windows-amd64.zip.
-          split -b 1500m ohos-sdk-mac-amd64.zip dist/ohos-sdk-mac-amd64.zip.
-          split -b 1500m ohos-sdk-mac-arm64.zip dist/ohos-sdk-mac-arm64.zip.
+          split -b 2000m ohos-sdk-windows-amd64.zip dist/ohos-sdk-windows-amd64.zip.
+          split -b 2000m ohos-sdk-mac-amd64.zip dist/ohos-sdk-mac-amd64.zip.
+          split -b 2000m ohos-sdk-mac-arm64.zip dist/ohos-sdk-mac-arm64.zip.
         shell: bash
 
       - name: Create release
